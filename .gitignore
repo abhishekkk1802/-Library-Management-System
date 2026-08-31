@@ -1,0 +1,42 @@
+# Compiled class files
+*.class
+out/
+bin/
+target/
+
+# Generated source list
+sources.txt
+
+# Log files
+*.log
+
+# Packaged artifacts
+*.jar
+*.war
+*.ear
+
+# Maven
+.mvn/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+
+# IDE — IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IDE — Eclipse
+.classpath
+.project
+.settings/
+
+# IDE — VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
