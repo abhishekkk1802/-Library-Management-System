@@ -8,6 +8,7 @@ target/
 sources.txt
 
 # Log files
+
 *.log
 
 # Packaged artifacts
